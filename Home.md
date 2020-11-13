@@ -35,6 +35,6 @@ Find friends within 10 km.
 `GET /user/nearby/friends`
 
 
-## Response
+### Response
 
 - userId 
